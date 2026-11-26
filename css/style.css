@@ -233,12 +233,17 @@ h6,
 }
 
 .page-header {
-    background: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), url(../img/carousel-1.jpg) center center no-repeat;
+    background: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), url(../img/carousels/about_header.png) center center no-repeat;
     background-size: cover;
 }
 
 .breadcrumb-item+.breadcrumb-item::before {
     color: var(--light);
+}
+
+.value-bullet {
+    color: var(--goldy);
+    font-weight: 600;
 }
 
 
@@ -370,6 +375,10 @@ h6,
 
 .project .nav .nav-link.active h3 {
     color: #FFFFFF !important;
+}
+
+.ticks {
+    color: var(--primary);
 }
 
 
